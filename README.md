@@ -10,8 +10,7 @@ We Just started an exciting new project as game developers.
 
 * 🌍  I'm based in Guadalajara, Jalisco Mexico.
 * ✉️  You can contact me at [juanp.maravilla.19@gmail.com](mailto:juanp.maravilla.19@gmail.com)
-* 🧠  I'm learning C++ 20 and 23.
-* 🤝  I'm open to collaborating on International Projects as junior developer.
+* 🧠  Currently learning Godot.
 * ⚡  I love reading and playing FromSoftware video games.
 
 ### Skills
