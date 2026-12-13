@@ -1,11 +1,11 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Juan Maravilla
 ======================================================================================================================================
 
-C++ | JavaScript | Java developer
+Software Developer
 ------------------------------
 
-I am a C++ developer, my dreamjob is to create my own games with my best friend in Unreal Engine.
-I enjoy working with SQL databases as well. I have a Bachelor of Science in Information Technology, graduated on 2022.
+I am Software Developer, my dreamjob is to create Horror Video Games with my best friend.
+I have a Bachelor of Science in Information Technology, graduated on 2022. Currently Studying a new career path as Game developer.
 
 * 🌍  I'm based in Guadalajara, Jalisco Mexico.
 * ✉️  You can contact me at [juanp.maravilla.19@gmail.com](mailto:juanp.maravilla.19@gmail.com)
